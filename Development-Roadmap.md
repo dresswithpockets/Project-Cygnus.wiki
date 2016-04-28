@@ -32,7 +32,7 @@ Features will have their own pages on this Wiki. Click a feature to go to a full
 - World Generation: **Roads**
 
 ## Combat Features
-- Power Progression System
+- [Power Progression System](https://github.com/phxvyper/Project-Cygnus/wiki/Power)
 - Manual Aiming
 - Weapons
 - Equipment
