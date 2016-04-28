@@ -8,25 +8,45 @@ Features will have their own pages on this Wiki. Click a feature to go to a full
 
 ---
 
-### World Features
+## World Features
 - Semi-Random World Generation
 - Region Generation with Landscapes
 - Area-Biomes and Sub-Regions
-- Landscape: Greenlands
-- Landscape: Snowlands
-- Landscape: Deserts
-- Landscape: Jungles
-- Landscape: Lavalands
-- Landscape: Oceans
-- Landscape: Savannahs
-- Landscape: Deadlands
-- Landscape: Swamplands
-- Biome: Mountains
-- Biome: Flatland
-- Biome: Lake
-- Biome: Forest
-- World Generation: Towns
-- World Generation: Cities
-- World Generation: Dungeons
-- World Generation: Rivers
-- World Generation: Roads
+- Landscape: **Greenlands**
+- Landscape: **Snowlands**
+- Landscape: **Deserts**
+- Landscape: **Jungles**
+- Landscape: **Lavalands**
+- Landscape: **Oceans**
+- Landscape: **Savannahs**
+- Landscape: **Deadlands**
+- Landscape: **Swamplands**
+- Biome: **Mountains**
+- Biome: **Flatland**
+- Biome: **Lake**
+- Biome: **Forest**
+- World Generation: **Towns**
+- World Generation: **Cities**
+- World Generation: **Dungeons**
+- World Generation: **Rivers**
+- World Generation: **Roads**
+
+## Combat Features
+- Power Progression System
+- Manual Aiming
+- Weapons
+- Equipment
+- Dodging Attacks
+- Combos
+- Stunning & Knockback
+- Crowd Control
+
+## Adventure Features
+- Climbing
+- Swimming
+- Sailing
+- Portals
+- Missions
+- Procedural Questions
+- Home Towns
+- Revival Statues
