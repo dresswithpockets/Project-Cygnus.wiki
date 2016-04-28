@@ -36,7 +36,10 @@ In item generation, an Item's power is determined based off of the NPC that drop
 
 An Item's rarity is based off of the NPC that dropped it, the player that crafted/smelted it, or the area that it spawned in. Like so:
 
-if dropped by NPC, then ![npc item rarity](http://i.imgur.com/UxzmhBt.png)
+if dropped by NPC, then:
+
+![npc item rarity](http://i.imgur.com/UxzmhBt.png)
+
 - Where `v = the rarity of this item`
 - Where `p = the power of the NPC`
 - Where `n = the number of player-obtainable rarities`
