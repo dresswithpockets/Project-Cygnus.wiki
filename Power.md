@@ -5,9 +5,11 @@ Power is a linear representation of how much power the player, NPC or item has.
 
 For players, their power is redetermined every time their level increases via the following equation:
 
-![player power equation](http://i.imgur.com/IjKDDXe.png)
+![player power equation](http://i.imgur.com/xvCIOF4.png)
 
+- Where `p = the power of the player`
 - Where `A = the amplitude, or the power which the player's level must equal infinity in order to reach.`
+- Where `l = the level of the player`
 - Where `C = the shift constant, which changes the velocity of power in regards to player level.`
 
 Right now, `A = 100` and `C = 1/40`
