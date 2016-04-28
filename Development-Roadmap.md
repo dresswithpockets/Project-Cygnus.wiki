@@ -55,3 +55,25 @@ Features will have their own pages on this Wiki. Click a feature to go to a full
 - Pet Taming
 - Pet Attacks and Abilities
 - Riding Pets
+
+## Crafting, Smelting and Customization
+- Weapon Crafting and Smelting
+- Armor Crafting and Smelting
+- Cooking and Alchemy
+- Crafting Formulas
+- Weapon Customization
+- Armor Customization
+
+## Friendly NPCs
+- Ability Teaching NPC
+- Item Adapting NPC
+- Categorized Shop NPCs
+- Categorized Crafting NPCs
+- Inn NPC
+- Citizen and Roaming NPCs
+
+## Multiplayer Features
+- LAN Multiplayer
+- Private Multiplayer
+- Public Multiplayer
+- PvP
