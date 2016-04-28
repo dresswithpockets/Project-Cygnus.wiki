@@ -50,3 +50,8 @@ Features will have their own pages on this Wiki. Click a feature to go to a full
 - Procedural Questions
 - Home Towns
 - Revival Statues
+
+## Pets
+- Pet Taming
+- Pet Attacks and Abilities
+- Riding Pets
