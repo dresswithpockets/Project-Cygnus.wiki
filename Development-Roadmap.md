@@ -25,8 +25,8 @@ Features will have their own pages on this Wiki. Click a feature to go to a full
 - Biome: Flatland
 - Biome: Lake
 - Biome: Forest
-- World: Towns
-- World: Cities
-- World: Dungeons
-- World: Rivers
-- World: Roads
+- World Generation: Towns
+- World Generation: Cities
+- World Generation: Dungeons
+- World Generation: Rivers
+- World Generation: Roads
