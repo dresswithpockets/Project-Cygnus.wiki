@@ -45,5 +45,7 @@ _If dropped by NPC, then:_
   - Where `n = the number of player-obtainable rarities`
   - Where `A = the aforementioned Amplitude from the player Power Equation`
 
+_If crafted or smelted, then the power will be equal to the power of the recipe used._
+
 ### Equipping and Using Items?
 In order for players or NPCs to equip an item or use an item, the item's power must be equal to or less than the player or NPCs.
