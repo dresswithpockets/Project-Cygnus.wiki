@@ -18,6 +18,7 @@ In NPC generation, an NPC's power is determined by the sub region they were spaw
 
 ![NPC power equation](http://i.imgur.com/6yJj6LN.png)
 
+- Where `p = the power of the NPC`
 - Where `x = distance between the NPC and the Area-Boss' spawn`
 - Where `r = furthest perpendicular radial measure from the Area-Boss' spawn to an edge in the Area`
 - Where `C = range of variability constant`
@@ -26,8 +27,9 @@ Right now, `C = 0.10` which produces results of +/- 10% in power of NPCs.
 
 In item generation, an Item's power is determined based off of the NPC that dropped it, player that crafted/smelted it, or area that is spawned in. Power is based off of the rarity of the item. Upon generation, the item will add a value randomly obtained within this range:
 
-![Item power equation 1](http://i.imgur.com/tCIo9L5.png)
+![Item power range equation](http://i.imgur.com/tCIo9L5.png)
 
+- where `R = the range of possible power, to be randomly chosen`
 - Where `A = the aforementioned Amplitude from the player power equation`
 - Where `v = the rarity of this item, as an integer`
 - Where `n = the number of player-obtainable rarities`
