@@ -28,14 +28,7 @@ In NPC generation, an NPC's power is determined by the sub region they were spaw
 Right now, `C = 0.10` which produces results of +/- 10% in power of NPCs.
 
 #### Item Power
-In item generation, an Item's power is determined based off of the NPC that dropped it, player that crafted/smelted it, or area that is spawned in. Power is based off of the rarity of the item. Upon generation, the item will add a value randomly obtained within this range:
-
-![Item power range equation](http://i.imgur.com/xPEhmHO.png)
-
-- Where `R = the range of possible power, to be randomly chosen`
-- Where `A = the aforementioned Amplitude from the player power equation`
-- Where `v = the rarity of this item, as an integer`
-- Where `n = the number of player-obtainable rarities`
+In item generation, an Item's power is determined based off of the NPC that dropped it, player that crafted/smelted it, or area that is spawned in. Rarity is now independent of power and power is independent of rarity.
 
 ### Equipping and Using Items?
 In order for players or NPCs to equip an item or use an item, the item's power must be equal to or less than the player or NPCs.
