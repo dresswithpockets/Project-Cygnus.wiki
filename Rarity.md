@@ -10,6 +10,7 @@ _If dropped by NPC, then the rarity has an exponentially distributed chance of b
 - Where `D = a constant between 0 and 1 which changes the overall steepness of distribution of probability`.
 - Where `a = the augment power of the NPC`.
 - Where `x = a rarity ranging from 0 to a; the rarity to get the probability of`.
+- Where `f = the determined probability of the item receiving a rarity x`.
 
 #### Crafted or Smelted by Player
 _If crafted or smelted, then the rarity will be equal to the rarity of the recipe used._
