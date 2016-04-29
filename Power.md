@@ -1,8 +1,9 @@
 Power is a stat that all players, NPCs and items possess.
 
-### What does this mean?
+#### What does this mean?
 Power is a linear representation of how much power the player, NPC or item has.
 
+#### Player Power
 For players, their power is redetermined every time their level increases via the following equation:
 
 ![player power equation](http://i.imgur.com/xvCIOF4.png)
@@ -14,6 +15,7 @@ For players, their power is redetermined every time their level increases via th
 
 Right now, `A = 100` and `C = 1/40`
 
+#### NPC Power
 In NPC generation, an NPC's power is determined by the sub region they were spawned in. Their power is determined upon spawn like so:
 
 ![NPC power equation](http://i.imgur.com/6yJj6LN.png)
@@ -25,6 +27,7 @@ In NPC generation, an NPC's power is determined by the sub region they were spaw
 
 Right now, `C = 0.10` which produces results of +/- 10% in power of NPCs.
 
+#### Item Power
 In item generation, an Item's power is determined based off of the NPC that dropped it, player that crafted/smelted it, or area that is spawned in. Power is based off of the rarity of the item. Upon generation, the item will add a value randomly obtained within this range:
 
 ![Item power range equation](http://i.imgur.com/xPEhmHO.png)
@@ -33,19 +36,6 @@ In item generation, an Item's power is determined based off of the NPC that drop
 - Where `A = the aforementioned Amplitude from the player power equation`
 - Where `v = the rarity of this item, as an integer`
 - Where `n = the number of player-obtainable rarities`
-
-An Item's rarity is based off of the NPC that dropped it, the player that crafted/smelted it, or the area that it spawned in. Like so:
-
-_If dropped by NPC, then:_
-
-![npc item rarity](http://i.imgur.com/UxzmhBt.png)
-
-  - Where `v = the rarity of this item`
-  - Where `p = the power of the NPC`
-  - Where `n = the number of player-obtainable rarities`
-  - Where `A = the aforementioned Amplitude from the player Power Equation`
-
-_If crafted or smelted, then the power will be equal to the power of the recipe used._
 
 ### Equipping and Using Items?
 In order for players or NPCs to equip an item or use an item, the item's power must be equal to or less than the player or NPCs.
