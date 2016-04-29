@@ -18,7 +18,7 @@ Right now, `A = 100` and `C = 1/40`
 #### NPC Power
 In NPC generation, an NPC's power is determined by the sub region they were spawned in. Their power is determined upon spawn like so:
 
-![NPC power equation](http://i.imgur.com/tsfFOkE.png)
+![NPC power equation](http://i.imgur.com/dOJChhx.png)
 
 - Where `p = the power of the NPC`
 - Where `x = distance between the NPC and the Area-Boss' spawn`
