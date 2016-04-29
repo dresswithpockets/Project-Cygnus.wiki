@@ -1,7 +1,6 @@
-Power is a stat that all players, NPCs and items possess.
+Power is a stat that all players, NPCs and items possess. Power scales tangentially to the ability level of the player and defines what items the player can equip or use. Power also describes what power of items NPCs can drop, as well as the stats they spawn with.
 
-#### What does this mean?
-Power is a linear representation of how much power the player, NPC or item has.
+Power is a numeral representation of how much power the player, NPC or item has.
 
 #### Player Power
 For players, their power is redetermined every time their level increases via the following equation:
