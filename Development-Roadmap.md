@@ -11,7 +11,7 @@ Features will have their own pages on this Wiki. Click a feature to go to a full
 ## World Features
 - Semi-Random World Generation
 - Region Generation with Landscapes
-- Area-Biomes and Sub-Regions
+- Location Generation
 - Landscape: **Greenlands**
 - Landscape: **Snowlands**
 - Landscape: **Deserts**
@@ -21,15 +21,18 @@ Features will have their own pages on this Wiki. Click a feature to go to a full
 - Landscape: **Savannahs**
 - Landscape: **Deadlands**
 - Landscape: **Swamplands**
-- Biome: **Mountains**
-- Biome: **Flatland**
-- Biome: **Lake**
-- Biome: **Forest**
-- World Generation: **Towns**
-- World Generation: **Cities**
-- World Generation: **Dungeons**
-- World Generation: **Rivers**
+- Named Location: **Mountain**
+- Named Location: **Flatland**
+- Named Location: **Lake**
+- Named Location: **Forest**
+- Named Location: **Town**
+- Named Location: **City**
+- Named Location: **Castle**
+- Named Location: **Cavern**
+- World Generation: **River**
 - World Generation: **Roads**
+- World Generation: **Flora**
+- World Generation: **Fauna**
 
 ## Combat Features
 - [Power Progression System](https://github.com/phxvyper/Project-Cygnus/wiki/Power)
