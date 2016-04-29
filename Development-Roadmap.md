@@ -39,6 +39,7 @@ Features will have their own pages on this Wiki. Click a feature to go to a full
 - Manual Aiming
 - Weapons
 - Equipment
+- Abilities
 - Dodging Attacks
 - Combos
 - Stunning & Knockback
@@ -80,3 +81,19 @@ Features will have their own pages on this Wiki. Click a feature to go to a full
 - Private Multiplayer
 - Public Multiplayer
 - PvP
+
+## Mod/Plugin API Features
+- Client-side API
+- Server-side API
+- Custom Model Importing for Player models, NPC models, and Items
+- Custom Image Importing for Hotbar Avatars
+- Custom Sound Importing for All Sounds
+- Player Events and Player Control API
+- World Events and World Control API
+- Custom Weapons and Armor
+- Custom Abilities
+- Custom NPCs
+- Custom Pets and Pet Items
+- Custom Landscapes
+- Custom Named Locations
+- Custom Buildings
