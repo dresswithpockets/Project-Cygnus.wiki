@@ -6,7 +6,7 @@ Power is a linear representation of how much power the player, NPC or item has.
 #### Player Power
 For players, their power is redetermined every time their level increases via the following equation:
 
-![player power equation](http://i.imgur.com/xvCIOF4.png)
+![player power equation](http://i.imgur.com/jSeHod4.png)
 
 - Where `p = the power of the player`
 - Where `A = the amplitude, or the power which the player's level must equal infinity in order to reach.`
@@ -18,7 +18,7 @@ Right now, `A = 100` and `C = 1/40`
 #### NPC Power
 In NPC generation, an NPC's power is determined by the sub region they were spawned in. Their power is determined upon spawn like so:
 
-![NPC power equation](http://i.imgur.com/6yJj6LN.png)
+![NPC power equation](http://i.imgur.com/tsfFOkE.png)
 
 - Where `p = the power of the NPC`
 - Where `x = distance between the NPC and the Area-Boss' spawn`
