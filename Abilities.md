@@ -6,12 +6,19 @@ Ability collections are distributed similarly to rarities. That distribution is 
 ![Ability distribution](http://i.imgur.com/sc0hTep.png)
 
 - where `D = a constant between 0 and 1 which changes the overall steepness of distribution of tiers.`
-- where `t = a constant between 0 and 1 which represents the number of tiers required.`
+- where `t = a value between 0 and infinity which represents the number of tiers required.`
 - where `n = the total number of registered tiered abilities.`
 - where `a = the index of an ability, ranging from 0 to n`
 - where `T = the determined tier for an ability a.`
 
-Right now, `D = 0.99` and `t = 6.`
+Right now, `D = 0.99.` The value `t` is dictated by the following equation:
+
+![tier creation](http://i.imgur.com/j9R6RXQ.png)
+
+- where `n = the total number of registered tiered abilities.`
+- where `C = a constant with the units tiers/ability.`
+
+Right now, `C = 3/100.` (3 tiers per 100 abilities, or 0.03 tiers per 1 ability).
 
 Players can only obtain a certain amount of some tier X abilities before being cut off from that tier. 
 
