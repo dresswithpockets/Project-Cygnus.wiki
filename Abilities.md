@@ -45,5 +45,3 @@ If you mix up the order of your abilities when you register them, then they simp
 Keep in mind that, in reality, the total number of tiers will be large. Upwards of 100 or more. So a real distribution will look more akin to this:
 
 ![real tier distribution](http://i.imgur.com/ZXwDHyg.png)
-
-Assuming of course that `t = 10` which may not necessarily be true upon release.
