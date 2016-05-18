@@ -3,7 +3,7 @@ An ability is an equippable skill that completes a very specific action. Abiliti
 #### Ability Distribution
 Ability collections are distributed similarly to rarities. That distribution is dictated by the following equation:
 
-![Ability distribution](http://i.imgur.com/FjQBVyz.png)
+![Ability distribution](http://i.imgur.com/sc0hTep.png)
 
 - where `D = a constant between 0 and 1 which changes the overall steepness of distribution of tiers.`
 - where `n = the total number of registered tiered abilities.`
@@ -11,7 +11,7 @@ Ability collections are distributed similarly to rarities. That distribution is 
 - where `a = the index of an ability, ranging from 0 to n`
 - where `T = the determined tier for an ability a.`
 
-Right now, `D = 0.99.`
+Right now, `D = 0.99` and `t = 6.`
 
 Players can only obtain a certain amount of some tier X abilities before being cut off from that tier. 
 
