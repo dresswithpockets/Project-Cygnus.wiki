@@ -6,8 +6,8 @@ Ability collections are distributed similarly to rarities. That distribution is 
 ![Ability distribution](http://i.imgur.com/sc0hTep.png)
 
 - where `D = a constant between 0 and 1 which changes the overall steepness of distribution of tiers.`
+- where `t = a constant between 0 and 1 which represents the number of tiers required.`
 - where `n = the total number of registered tiered abilities.`
-- where `t = the total number of tiers requires.`
 - where `a = the index of an ability, ranging from 0 to n`
 - where `T = the determined tier for an ability a.`
 
