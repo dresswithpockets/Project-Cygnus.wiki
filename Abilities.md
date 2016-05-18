@@ -10,3 +10,33 @@ Ability collections are distributed similarly to rarities. That distribution is 
 - where `t = the total number of tiers requires.`
 - where `a = the index of an ability, ranging from 0 to n`
 - where `T = the determined tier for an ability a.`
+
+Right now, `D = 0.99.`
+
+Players can only obtain a certain amount of some tier X abilities before being cut off from that tier. 
+
+#### Abilities in Mods and Content Packs
+For mod creators, having an automated tier system might be a little strange. To ensure that abilities are distributed properly, we have an order-based registration system.
+
+If you're a mod creator and you have multiple abilities, you *must* register your abilities in the order that you want them to be tiered. Here's an example:
+
+- Total number of tiers is 3 (`t = 3`).
+- The number of abilities that are built in to the game is 6 (`n0 = 6`)
+- You, the modder, have 3 abilities you want to register and they all have different levels of power. You want ability 1 to be in tier 1, ability 2 to be in tier 2, and ability 3 to be tier 3. (`n1 = 3`)
+- The total number of abilities becomes 9. (`n = n0 + n1 = 9`)
+
+In order for this distribution to work properly, you'll want ability 1 to be registered 1st, ability 2 to be registered 2nd, and ability 3 to be registered 3rd:
+
+![ability registration](http://i.imgur.com/lzumMjV.png)
+
+Here is what the distribution of tiers will look like afterwards:
+
+![tier dist](http://i.imgur.com/6gQdbFG.png)
+
+If you mix up the order of your abilities when you register them, then they simply will not go in the tiers that you want.
+
+Keep in mind that, in reality, the total number of tiers will be large. Upwards of 100 or more. So a real distribution will look more akin to this:
+
+![real tier distribution](http://i.imgur.com/RY6rPWp.png)
+
+Assuming of course that `t = 10` which may not necessarily be true upon release.
