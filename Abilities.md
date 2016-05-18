@@ -42,6 +42,12 @@ Here is what the distribution of tiers will look like afterwards:
 
 If you mix up the order of your abilities when you register them, then they simply will not go in the tiers that you want.
 
-Keep in mind that, in reality, the total number of tiers will be large. Upwards of 100 or more. So a real distribution will look more akin to this:
+However, in a real case of 9 abilities, the distribution will look more like this:
 
-![real tier distribution](http://i.imgur.com/ZXwDHyg.png)
+![real case 9 tiers](http://i.imgur.com/gaJj0Rs.png)
+
+because `t(9)` will return a different value than `t = 3.`
+
+Keep in mind that, in reality, the total number of abilities will be large. Upwards of 100 or more. So a real distribution will look more akin to this:
+
+![real tier distribution](http://i.imgur.com/z0iMStz.png)
