@@ -38,7 +38,7 @@ Finally, the relative tier to adjust the results of the above equation is determ
 - where `ρ = the player's power level.`
 
 #### Ability Distribution
-Ability collections are distributed similarly to rarities. That distribution is dictated by the following equation:
+Ability collections, which are called Tiers, are distributed similarly to rarities. That distribution is dictated by the following equation:
 
 ![Ability distribution](http://i.imgur.com/sc0hTep.png)
 
