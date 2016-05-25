@@ -1,5 +1,42 @@
 An ability is an equippable skill that completes a very specific action. Abilities can range in types from healing to damage-dealing.
 
+#### Learning Abilities
+Abilities can be learned at the concept Perfuser NPC, who will teach you new abilities in exchange for Souls. The Perfuser will determine the ability to teach you through multiple equations.
+
+#### Tier Range
+
+The first equation determines the total number of tiers that the perfuser's range will clamp to:
+
+![Tier range](http://i.imgur.com/5svTRW9.png)
+
+- where `T = the total number of tiers.`
+- where `C = a constant in the range (c, 1].`
+
+Right now `C = 0.25.`
+
+#### Probability Distribution
+
+The distribution of probabilities for each tier in the tier range is determined by the following distribution equation:
+
+![tier selection distribution](http://i.imgur.com/LFH5bns.png)
+
+- where ![](http://i.imgur.com/TjxRdZl.png)`= the probability of each tier.`
+- where `t = a number positioned relative to the player's power level, representing a tier in the range [0, n(T)].`
+- where `D = a constant from 0 to 1 which determines the steepness of the distribution.`
+- where `T = the total number of tiers.`
+
+The right side of ![TSD function](http://i.imgur.com/8g6KM02.png) is to ensure that ![TSD summative](http://i.imgur.com/FZ2vaiB.png) has less than a `1%` deviation from a value of `1.0.` The majority of the time, however, the left side of ![TSD function](http://i.imgur.com/8g6KM02.png) will already be within that deviation.
+
+#### Tier Adjustments
+
+Finally, the relative tier to adjust the results of the above equation is determined by:
+
+![tier adjustment](http://i.imgur.com/tp2tscw.png)
+
+- where `m = the tier to adjust by.`
+- where `T = the total number of tiers.`
+- where `ρ = the player's power level.`
+
 #### Ability Distribution
 Ability collections are distributed similarly to rarities. That distribution is dictated by the following equation:
 
