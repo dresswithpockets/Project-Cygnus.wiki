@@ -14,7 +14,7 @@ The first equation determines the total number of tiers that the perfuser's rang
 
 Right now `C = 0.25.`
 
-#### Probability Distribution
+#### Tier Probability Distribution
 
 The distribution of probabilities for each tier in the tier range is determined by the following distribution equation:
 
@@ -37,7 +37,7 @@ Finally, the relative tier to adjust the results of the above equation is determ
 - where `T = the total number of tiers.`
 - where `ρ = the player's power level.`
 
-#### Ability Distribution
+#### Ability Distribution in Tiers
 Ability collections, which are called Tiers, are distributed similarly to rarities. That distribution is dictated by the following equation:
 
 ![Ability distribution](http://i.imgur.com/sc0hTep.png)
