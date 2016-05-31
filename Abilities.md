@@ -37,6 +37,12 @@ Finally, the relative tier to adjust the results of the above equation is determ
 - where `T = the total number of tiers.`
 - where `ρ = the player's power level.`
 
+The range that the Perfuser will clamp tier-wise to looks like this: 
+
+![perfuser range](http://i.imgur.com/zZ1diFS.png)
+
+Once a tier is no longer in that range, the player can no longer obtain or roll for new abilities in that tier.
+
 #### Ability Distribution in Tiers
 Ability collections, which are called Tiers, are distributed similarly to rarities. That distribution is dictated by the following equation:
 
